@@ -1,0 +1,15 @@
+# Datos grandes (gestionados en S3)
+*.csv
+*.parquet
+*.feather
+
+# Secretos
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDF generados
+*.pdf
